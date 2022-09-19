@@ -33,6 +33,5 @@ Appelez BullyingCanada maintenant - (877) 352-4497
 Vous préférez les textos ou les courriels ?
 
 (877) 352-4497
-ou vous pouvez envoyer un courriel à notre équipe de soutien 24 heures sur 24, 7 jours sur 7 et 365 jours par an :
-
+ou vous pouvez envoyer un courriel à notre équipe de soutien 24 heures 
 [Support@BullyingCanada.ca](mailto:Support@BullyingCanada.ca)
